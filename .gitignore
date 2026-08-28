@@ -1,0 +1,20 @@
+# Build output
+/build/
+/vendor/
+/node_modules/
+/*.zip
+
+# Legacy plugin kept on disk for reference during the rewrite — not shipped and
+# not committed. The generated option inventory is small and genuinely useful to
+# have in history, so it is kept.
+/_legacy/*
+!/_legacy/_inventory/
+
+# Tooling
+/.phpunit.cache/
+/.phpcs.cache
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
